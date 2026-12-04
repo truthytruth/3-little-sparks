@@ -39,3 +39,15 @@ Read this first in a new session (after `CLAUDE.md`).
   2026-11-26, owner's yes; 3littlesparks.com had no active rules. Email Routing itself was left on on
   purpose: disabling it can remove the DNS records it manages (the merged SPF) and Spark Stock's
   sending shares that Cloudflare email setup.
+
+## 2026-12-04: shop preview for the owner's wife
+- **https://preview.3littlesparks.com** (owner's yes): a look-only preview of the planned site (shop with
+  sections, item page with photo gallery, cart, checkout in her colors, shipping & policies draft) using 19
+  of her real items and photos from Spark Stock; 3D prints and Accessories are samples. Nothing can be
+  bought (Pay buttons only show "Preview only"); `noindex` everywhere.
+- Hosted as the Cloudflare **Worker `3ls-preview`** (pages and photos inside the script) with a Workers
+  custom domain; not in this repo. Built from the design mock-up (claude.ai artifact). An empty Pages
+  project `3ls-preview` is left from a first attempt (this environment can't upload to Pages directly).
+- To take it down: delete the Worker's custom domain and the Worker in Cloudflare (Workers & Pages).
+- Open: her answers on the mock-up (look, sections, About box, policy wording and [bracketed] details,
+  social links), then the real site change here on a branch.
