@@ -5,6 +5,8 @@ Read this first in a new session (after `CLAUDE.md`).
 ## Current state (2026-11-02)
 - Live at https://3littlesparks.com (GitHub Pages). Links: Whatnot and Vinted. The Mercari shop
   was removed on 2026-10-15.
+- 2026-12-17 (owner's request): the Vinted link was removed (button, Google structured data and
+  page descriptions). Whatnot is now the only shop link. Older notes below that mention Vinted are history.
 
 ## Planned: the site becomes a shop (2026-11-24)
 - Owner's decisions: a full shop (galleries, product pages, cart, Stripe checkout) fed from Spark Stock,
